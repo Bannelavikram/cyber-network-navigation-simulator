@@ -29,7 +29,7 @@ export default function Navbar() {
   }, []);
 
   return (
-    <header className="h-20 bg-[#08101f]/90 backdrop-blur-xl border-b border-cyan-500/20 flex items-center justify-between px-8">
+    <header className="h-14 bg-[#030810]/95 backdrop-blur-xl border-b border-cyan-500/15 flex items-center justify-between px-6">
 
       {/* Left */}
 

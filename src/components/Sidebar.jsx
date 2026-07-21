@@ -18,7 +18,7 @@ const menu = [
 
 export default function Sidebar() {
   return (
-    <aside className="w-72 bg-[#08101f] border-r border-cyan-500/20 flex flex-col">
+    <aside className="w-56 bg-[#030810] border-r border-cyan-500/15 flex flex-col">
 
       {/* Logo */}
       <div className="h-24 flex flex-col justify-center items-center border-b border-cyan-500/20">
