@@ -23,6 +23,27 @@ yarn dev
 # or
 pnpm dev
 ```
+# Project Screenshots
+
+## Dashboard
+![Dashboard](screenshots/dashboard.png)<img width="1917" height="925" alt="Screenshot 2026-07-22 105837" src="https://github.com/user-attachments/assets/8478b4c2-7394-4ea6-8f77-c087c913ab3d" />
+
+
+## Network Map
+![Network Map](screenshots/network-map.png)<img width="1592" height="908" alt="Screenshot 2026-07-22 110027" src="https://github.com/user-attachments/assets/8e0391ac-0391-4b41-912b-1d185524c640" />
+
+
+## BFS Algorithm
+![BFS](screenshots/bfs-result.png)<img width="1607" height="907" alt="Screenshot 2026-07-22 105909" src="https://github.com/user-attachments/assets/3e511e9e-42ab-4d4f-b101-cf0d05c30d06" />
+
+
+## DFS Algorithm
+![DFS](screenshots/dfs-result.png)<img width="1631" height="910" alt="Screenshot 2026-07-22 105925" src="https://github.com/user-attachments/assets/6d5765d6-9ea5-49e5-9c1d-33430e0a03bc" />
+
+
+## Dijkstra Algorithm
+![Dijkstra](screenshots/dijkstra-result.png)<img width="1592" height="910" alt="Screenshot 2026-07-22 105951" src="https://github.com/user-attachments/assets/fc7964c5-7ad0-4be7-b689-f6ed7954c270" />
+
 
 
 
